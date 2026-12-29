@@ -1,7 +1,7 @@
 """Spinach Gives Up Tuesday: the whole letter exchange, score 74.
 
-Writes the finished letter exchange to entry.txt in the output folder
-named by MAKEFUN_OUTPUT_DIR, falling back to /output.
+Writes the finished letter exchange, byte for byte, to entry.txt in
+the output folder named by MAKEFUN_OUTPUT_DIR, falling back to /output.
 """
 
 import os
@@ -17,7 +17,7 @@ Letter number 706, code 7D0601"""
 
 
 def main() -> int:
-    """Write the letter entry, with its trailing newline, to entry.txt."""
+    """Write the letter entry, trailing newline included, to entry.txt."""
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     entry_path = output_dir / "entry.txt"
